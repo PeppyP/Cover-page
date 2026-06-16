@@ -23,7 +23,6 @@ body {
     overflow: hidden;
 }
 
-/*Scroll Snapping Container & Hide Scrollbar*/
 .container {
     height: 100vh;
     overflow-y: scroll;
@@ -33,7 +32,6 @@ body {
 .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
 .no-scrollbar::-webkit-scrollbar { display: none; }
 
-/*Section Styling and Color Changes*/
 .page-section {
     height: 100vh;
     scroll-snap-align: start;
@@ -59,7 +57,6 @@ body {
 .content-hidden { opacity: 0; transform: translateY(20px); }
 .content-visible { opacity: 1; transform: translateY(0); }
 
-/*Typography, Cards, Navigation*/
 h1 { font-size: 4.5em; font-weight: 900; margin-bottom: 0.1em; }
 h2 { font-size: 3em; font-weight: 800; margin-bottom: 1em; }
 h3 { font-size: 1.5em; font-weight: 600; margin-bottom: 0.5em; }

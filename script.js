@@ -2,7 +2,6 @@ document.addEventListener('DOMContentLoaded', () => {
     const container = document.querySelector('.container');
     const sections = document.querySelectorAll('.page-section');
 
-    // --- Anchor Link Smooth Scrolling ---
     const navLinks = document.querySelectorAll('.home-nav a, .back-link');
 
     navLinks.forEach(link => {
@@ -17,7 +16,6 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 
-    // --- Content Fade-In/Fade-Out Logic using Intersection Observer ---
     const observerOptions = {
         root: container,
         threshold: 0.7 
@@ -41,7 +39,6 @@ document.addEventListener('DOMContentLoaded', () => {
         observer.observe(section);
     });
     
-    // Manually trigger the visibility for the initial Home section load
     document.querySelector('#home .content').classList.remove('content-hidden');
     document.querySelector('#home .content').classList.add('content-visible');
 });
